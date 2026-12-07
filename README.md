@@ -1,30 +1,5 @@
 MailHawk — Email Intelligence & OSINT Framework
 
-<div align="center">
-
-```
-    ███╗   ███╗ █████╗ ██╗██╗     ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗
-    ████╗ ████║██╔══██╗██║██║     ██║  ██║██╔══██╗██║    ██║██║ ██╔╝
-    ██╔████╔██║███████║██║██║     ███████║███████║██║ █╗ ██║█████╔╝
-    ██║╚██╔╝██║██╔══██║██║██║     ██╔══██║██╔══██║██║███╗██║██╔═██╗
-    ██║ ╚═╝ ██║██║  ██║██║███████╗██║  ██║██║  ██║╚███╔███╔╝██║  ██╗
-    ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝
-```
-
-Email Intelligence Framework
-
-Author: SYLHETYHACKVENGER (THE-ERROR808)
-Version: 1.0.0
-Language: Python 3.10+
-License: Educational / Research Use Only
-
-https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white
-https://img.shields.io/badge/Async-httpx%20%2B%20asyncio-00E5FF?style=flat-square
-https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-FF2D55?style=flat-square
-https://img.shields.io/badge/Status-Active-00FF88?style=flat-square
-https://img.shields.io/badge/PRs-Welcome-FFD700?style=flat-square
-
-</div>
 
 ---
 
