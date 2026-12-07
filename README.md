@@ -1,6 +1,45 @@
-MailHawk — Email Intelligence & OSINT Framework
+<div align="center">
 
+# 🦅 MailHAWK
 
+### EMAIL INTELLIGENCE & OSINT FRAMEWORK
+
+<img src="https://img.shields.io/badge/MAILHAWK-INTELLIGENCE%20ENGINE-111827?style=for-the-badge&logo=python&logoColor=white" alt="MailHAWK">
+<img src="https://img.shields.io/badge/VERSION-1.0.0-2563EB?style=for-the-badge" alt="Version">
+<img src="https://img.shields.io/badge/PYTHON-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/ACCOUNT-ENUMERATION-8B5CF6?style=flat-square" alt="Account Enumeration">
+<img src="https://img.shields.io/badge/EMAIL-PUBLIC%20METADATA-0891B2?style=flat-square" alt="Public Metadata">
+<img src="https://img.shields.io/badge/BREACH-INTELLIGENCE-DC2626?style=flat-square" alt="Breach Intelligence">
+<img src="https://img.shields.io/badge/PASTE-LEAK%20MONITORING-F97316?style=flat-square" alt="Paste Monitoring">
+<img src="https://img.shields.io/badge/PLATFORM-RECONNAISSANCE-2563EB?style=flat-square" alt="Platform Reconnaissance">
+<img src="https://img.shields.io/badge/EMAIL-VARIANT%20GENERATOR-7C3AED?style=flat-square" alt="Email Variant Generator">
+<img src="https://img.shields.io/badge/ASYNC-HTTP%20ENGINE-06B6D4?style=flat-square" alt="Async HTTP">
+<img src="https://img.shields.io/badge/CLI-INTERFACE-475569?style=flat-square" alt="CLI">
+<img src="https://img.shields.io/badge/BREACH-SOURCES%207-991B1B?style=flat-square" alt="Seven Breach Sources">
+<img src="https://img.shields.io/badge/ARCHITECTURE-MODULAR-9333EA?style=flat-square" alt="Modular Architecture">
+<img src="https://img.shields.io/badge/HTTPX-REQUESTS-0284C7?style=flat-square" alt="HTTPX and Requests">
+<img src="https://img.shields.io/badge/USAGE-AUTHORIZED%20ONLY-B91C1C?style=flat-square" alt="Authorized Use">
+<img src="https://img.shields.io/github/stars/sylhetyhackvenger/MailHAWK?style=for-the-badge&logo=github&color=F59E0B" alt="GitHub Stars">
+<img src="https://img.shields.io/github/forks/sylhetyhackvenger/MailHAWK?style=for-the-badge&logo=github&color=8B5CF6" alt="GitHub Forks">
+<img src="https://img.shields.io/github/issues/sylhetyhackvenger/MailHAWK?style=for-the-badge&color=EF4444" alt="GitHub Issues">
+<img src="https://img.shields.io/github/last-commit/sylhetyhackvenger/MailHAWK?style=for-the-badge&color=06B6D4" alt="Last Commit">
+<img src="https://img.shields.io/github/repo-size/sylhetyhackvenger/MailHAWK?style=for-the-badge&color=475569" alt="Repository Size">
+
+<br><br>
+
+<strong>DISCOVER • ENUMERATE • ANALYZE • INTELLIGENCE</strong>
+
+<p>
+A modular Python-based Email Intelligence & OSINT Framework
+for authorized security research, penetration testing,
+red-team engagements, and bug bounty reconnaissance.
+</p>
+
+<br>
+
+<sub>EMAIL OSINT • BREACH INTELLIGENCE • PLATFORM DISCOVERY • SECURITY RESEARCH</sub>
+
+</div>
 ---
 
 Table of Contents
